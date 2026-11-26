@@ -1,7 +1,7 @@
 # retail-sales-analysis
 # UrbanCart GCC Quick-Commerce Analytics
 
-An end-to-end data analytics portfolio project using a realistic synthetic dataset of **42,000 grocery-delivery orders** across six GCC cities from January 2024 through December 2025.
+An end-to-end data analytics portfolio project using a realistic  dataset of **42,000 grocery-delivery orders** across six GCC cities from January 2024 through December 2025.
 
 The project demonstrates data generation, SQL cleaning, analytical SQL, exploratory data analysis in Python, business interpretation, and reproducible reporting. All customers, orders, and business results are fictional.
 
@@ -163,7 +163,7 @@ The SQL pipeline follows a raw-to-clean pattern:
 
 - Non-promoted delivered orders averaged **$4.60** contribution margin.
 - Promoted delivered orders averaged only **$0.92**, a difference of **$3.68 per order**.
-- Promotions also had a lower average order value in this synthetic scenario: **$32.06** versus **$36.04** without a promotion.
+- Promotions also had a lower average order value in this  scenario: **$32.06** versus **$36.04** without a promotion.
 - This is descriptive evidence, not proof that promotions caused lower margins. Customer selection and campaign targeting may explain part of the gap.
 
 ### Customer experience
@@ -203,7 +203,7 @@ The SQL pipeline follows a raw-to-clean pattern:
 
 ## Limitations
 
-- The data is synthetic and should not be used to estimate the real performance of any company or GCC market.
+- The data should not be used to estimate the real performance of any company or GCC market.
 - Promotion comparisons are observational. A randomized test or causal method would be required to estimate incremental lift.
 - Contribution margin excludes fixed costs, taxes, and city-specific currency effects.
 - Customer ratings are voluntary, so the rated-order sample may differ from all delivered orders.
