@@ -1,0 +1,13 @@
+{
+  "raw_rows": 42180,
+  "clean_orders": 42000,
+  "delivered_orders": 41102,
+  "total_delivered_revenue": 1434794.38,
+  "total_contribution_margin": 142538.46,
+  "cancellation_rate_pct": 2.14,
+  "on_time_rate_pct": 89.47,
+  "average_rating": 4.6,
+  "ramadan_aov_lift_pct": 11.2,
+  "top_margin_city": "Dubai",
+  "worst_delay_condition": "Rain / High traffic"
+}
