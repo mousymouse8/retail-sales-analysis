@@ -203,7 +203,6 @@ The SQL pipeline follows a raw-to-clean pattern:
 
 ## Limitations
 
-- The data should not be used to estimate the real performance of any company or GCC market.
 - Promotion comparisons are observational. A randomized test or causal method would be required to estimate incremental lift.
 - Contribution margin excludes fixed costs, taxes, and city-specific currency effects.
 - Customer ratings are voluntary, so the rated-order sample may differ from all delivered orders.
